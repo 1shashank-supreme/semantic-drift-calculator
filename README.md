@@ -1,5 +1,4 @@
-# IS-698 Team-9 Semantic Drift Auditor
-
+# Semantic Drift Calculator
 This is our project which analyzes semantic drift in software requirements during iterative refinement using an LLM and semantic similarity scoring.
 
 ## Prerequisites
@@ -111,7 +110,7 @@ After the application opens in the browser:
 
 - Go to the **sidebar**
 - Enter your **Groq API key**
-- Groq API key - REDACTED_GROQ_API_KEY (Note:- Make sure to sign in and create a new API key, as this will have token limit)
+- Enter a valid Groq API key in the sidebar. Keep the key private and never commit it to the repository.
 - Adjust drift thresholds if needed
 - Select the number of refinement iterations
 
